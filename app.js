@@ -27,14 +27,14 @@ const defaultGamesList = [
     name: "Guitar Hero III",
     image: "https://archive.org/download/gh-3-c_202503/OIPfixed.jpeg",
     category: "Todos los Juegos",
-    price: 3500,
+    price: 4000,
     description: "Juego en DVD para PS2."
   },
   {
     id: "g1",
     name: "Dragon Ball Z: Budokai Tenkaichi 3 [Latino MOD]",
     category: "MODS",
-    price: 3500,
+    price: 4000,
     image: "https://images.launchbox-app.com/76fe49ea-b771-4758-b09d-7416ffa8a5d4.png",
     description: "Versión MOD definitiva en DVD con voces en Español Latino originales (Audio Latino), más de 160 personajes."
   },
@@ -66,7 +66,7 @@ const defaultGamesList = [
     id: "g5",
     name: "The Simpsons Hit & Run LATINO",
     category: "MODS",
-    price: 3500,
+    price: 4000,
     image: "https://www.lukiegames.com/assets/images/PS2/ps2_simpsons_hit_and_run-110214.jpg",
     description: "La obra maestra de Los Simpson doblada al Español Latino por los actores de voz originales."
   },
@@ -74,7 +74,7 @@ const defaultGamesList = [
     id: "g7",
     name: "Need for Speed: Most Wanted",
     category: "Todos los Juegos",
-    price: 3500,
+    price: 4000,
     image: "https://tse1.mm.bing.net/th/id/OIP.gDP7QBdqR9D0_GP68jQcagHaKG?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
     description: "Carreras callejeras ilegales, persecuciones policiales extremas y la codiciada Blacklist."
   },
@@ -90,7 +90,7 @@ const defaultGamesList = [
     id: "g9",
     name: "Guitar Hero II",
     category: "Todos los Juegos",
-    price: 3500,
+    price: 4000,
     image: "https://www.lukiegames.com/assets/images/PS2/ps2_guitar_hero_ii-110214.jpg",
     description: "Demuestra tus habilidades de rockstar con los mejores clásicos del rock y metal mundial."
   },
@@ -99,7 +99,7 @@ const defaultGamesList = [
     name: "Silent Hill 2",
     category: "Los más pedidos",
     price: 4000,
-    image: "https://th.bing.com/th/id/R.9d3a32ebc4cb686f55d837c2bd2b85e4?rik=b%2bE77p7SBpyndw&riu=http%3a%2f%2fwww.retroplace.com%2fpics%2fps2%2fpackshots%2f81203--silent-hill-2.png&ehk=shaPfv%2b6K68AKRnQSJqdM4TVvM3xEyHoVRPUoNvFxNY%3d&risl=&pid=ImgRaw&r=0",
+    image: "https://www.lukiegames.com/assets/images/PS2/ps2_silent_hill_2-110214.jpg",
     description: "La máxima obra maestra del survival horror psicológico en una brumosa ciudad."
   },
   {
@@ -122,7 +122,7 @@ const defaultGamesList = [
     id: "g13",
     name: "BLACK",
     category: "Todos los Juegos",
-    price: 3500,
+    price: 4000,
     image: "https://tse1.mm.bing.net/th/id/OIP.qhT5OCK-ve0ydTKwy0NZ3wHaKU?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
     description: "El shooter en primera persona con la mejor calidad gráfica y explosiones de la consola."
   },
@@ -130,8 +130,8 @@ const defaultGamesList = [
     id: "g14",
     name: "Metal Gear Solid 3: Snake Eater",
     category: "Todos los Juegos",
-    price: 3500,
-    image: "https://tse2.mm.bing.net/th/id/OIP.8GPNdqWS3Hy1LdkUnOWGNwHaKh?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
+    price: 4000,
+    image: "https://www.lukiegames.com/assets/images/PS2/ps2_metal_gear_solid_3_snake_eater-110214.jpg",
     description: "Supervivencia y sigilo en la jungla soviética durante la Guerra Fría."
   },
   {
@@ -146,7 +146,7 @@ const defaultGamesList = [
     id: "g16",
     name: "GTA Argentina MOD (Barrio Fino)",
     category: "MODS",
-    price: 3500,
+    price: 4000,
     image: "https://tse2.mm.bing.net/th/id/OIP._E3fSnxt9a4INC3I8Ac2ogHaE9?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
     description: "MOD argentino de GTA con colectivos, autos locales, música cumbia y graffitis autóctonos."
   },
@@ -154,7 +154,7 @@ const defaultGamesList = [
     id: "g17",
     name: "Bully",
     category: "Todos los Juegos",
-    price: 3500,
+    price: 4000,
     image: "https://tse2.mm.bing.net/th/id/OIP.BLhdOI7ynJhgKMJntZAKkQHaKp?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
     description: "Encarna a Jimmy Hopkins para sobrevivir a la escuela preparatoria Bullworth Academy."
   },
@@ -170,7 +170,7 @@ const defaultGamesList = [
     id: "g19",
     name: "God of War I",
     category: "MODS",
-    price: 3500,
+    price: 4000,
     image: "https://th.bing.com/th/id/R.37b2d11a4457e35debae01428cdf2f74?rik=ccullnotKdwfUg&riu=http%3a%2f%2f2.bp.blogspot.com%2f-1pQo2CHmL2c%2fVIOlt_d1J_I%2fAAAAAAAAAJU%2fuF8Z9iaBQfY%2fs1600%2fvv.jpg&ehk=FELy08OeV3UgAL6A3URkPWtvIcWCR4IlXAY4ObQPx1s%3d&risl=&pid=ImgRaw&r=0",
     description: "El inicio de la leyenda de Kratos totalmente doblado al español castellano."
   },
@@ -410,6 +410,30 @@ function getSVGPlaceholder(title) {
   return 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(svgString);
 }
 
+// Escape HTML safely for dynamic strings
+function escapeHTML(str) {
+  return String(str || '')
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;')
+    .replace(/'/g, '&#39;');
+}
+
+// Request a game not currently listed in the catalog via WhatsApp
+function requestCustomGameWhatsApp(customName = '') {
+  try { playClickSound(); } catch(e){}
+  const gameTitle = (customName || '').trim();
+  let message = "🎮 *CONSULTA POR JUEGO DE PS2 EN DVD (RÍO GRANDE)*\n\n";
+  if (gameTitle) {
+    message += `Hola! Busqué *"${gameTitle}"* en el catálogo y no lo encontré. ¿Lo tendrías disponible para grabar en DVD?`;
+  } else {
+    message += "Hola! Quería consultar si conseguís o grabás un juego de PS2 que no vi en el catálogo.";
+  }
+  const whatsappURL = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
+  window.open(whatsappURL, '_blank');
+}
+
 // Clean and validate image URL
 function sanitizeImageUrl(url, title) {
   if (!url || typeof url !== 'string' || !url.trim()) {
@@ -474,16 +498,31 @@ function renderCatalog() {
 
   if (pageItems.length === 0) {
     const isFavTab = currentCategory === 'Favoritos';
+    const trimmedQuery = searchQuery.trim();
+    const safeQuery = escapeHTML(trimmedQuery);
+    const requestBtnHtml = (!isFavTab)
+      ? `<button type="button" id="empty-request-wa-btn" class="btn-neon btn-green" style="margin: 16px auto 0; justify-content: center;">
+           📲 ${trimmedQuery ? `Pedir "${safeQuery}" por WhatsApp` : 'Consultar por otro juego en WhatsApp'}
+         </button>`
+      : '';
+
     gridContainer.innerHTML = `
       <div style="grid-column: 1 / -1; text-align: center; padding: 50px 20px; color: var(--text-muted);">
         <h3 style="font-family: var(--font-heading); color: var(--magenta-glow); font-size: 1.3rem;">
           ${isFavTab ? '¡No tienes juegos en Favoritos todavía!' : '¡No se encontraron juegos!'}
         </h3>
         <p style="margin-top: 8px;">
-          ${isFavTab ? 'Toca el corazón ❤️ en la portada de cualquier juego para armar tu lista de preferidos.' : 'Intenta cambiar la búsqueda o ingresa a Modo Admin para agregar juegos.'}
+          ${isFavTab ? 'Toca el corazón ❤️ en la portada de cualquier juego para armar tu lista de preferidos.' : '¿Buscás un título en especial? Escribinos y te confirmamos si lo tenemos para grabar en DVD.'}
         </p>
+        ${requestBtnHtml}
       </div>
     `;
+
+    const emptyReqBtn = document.getElementById('empty-request-wa-btn');
+    if (emptyReqBtn) {
+      emptyReqBtn.addEventListener('click', () => requestCustomGameWhatsApp(trimmedQuery));
+    }
+
     paginationContainer.innerHTML = '';
     return;
   }
@@ -514,7 +553,7 @@ function renderCatalog() {
           <h3 class="game-title" onclick="openQuickviewModal('${game.id}')" title="${game.name}">${game.name}</h3>
           <p class="game-desc">${game.description || 'Juego en formato DVD para consola Playstation 2.'}</p>
           <div class="card-footer">
-            <span class="game-price">$${(game.price || 3500).toLocaleString('es-AR')}</span>
+            <span class="game-price">$${(game.price || 4000).toLocaleString('es-AR')}</span>
             <button class="btn-add-quote" onclick="addToCart('${game.id}'); event.stopPropagation();" title="Agregar ${game.name} al carrito">
               <span class="btn-cart-icon">🛒</span>
               <span class="btn-text-full">Agregar al carrito</span>
@@ -670,11 +709,7 @@ function handleCategoryPriceDefault(catSelectId, priceInputId) {
   const priceInput = document.getElementById(priceInputId);
   if (!catSelect || !priceInput) return;
 
-  if (catSelect.value === 'Los más pedidos') {
-    priceInput.value = 4000;
-  } else {
-    priceInput.value = 3500;
-  }
+  priceInput.value = 4000;
 }
 
 function goToPage(page) {
@@ -785,7 +820,7 @@ function openQuickviewModal(gameId) {
   }
 
   if (qvTitle) qvTitle.textContent = game.name;
-  if (qvPrice) qvPrice.textContent = `$${(game.price || 3500).toLocaleString('es-AR')}`;
+  if (qvPrice) qvPrice.textContent = `$${(game.price || 4000).toLocaleString('es-AR')}`;
   if (qvDesc) {
     qvDesc.textContent = game.description || 'Juego en formato físico DVD para consola Sony PlayStation 2. Grabado y probado individualmente para garantizar su óptimo rendimiento en consolas con chip.';
   }
@@ -825,7 +860,7 @@ function openAddGameModal() {
   const catSelect = document.getElementById('game-category');
   const priceInput = document.getElementById('game-price');
   if (catSelect && priceInput) {
-    priceInput.value = catSelect.value === 'Los más pedidos' ? 4000 : 3500;
+    priceInput.value = 4000;
   }
   const modal = document.getElementById('add-game-modal');
   if (modal) modal.classList.add('active');
@@ -855,7 +890,7 @@ function saveNewGame(event) {
     name: nameInput.value.trim(),
     image: sanitizeImageUrl(rawImage, nameInput.value.trim()),
     category: categorySelect ? categorySelect.value : "Todos los Juegos",
-    price: priceInput ? (parseInt(priceInput.value) || 3500) : 3500,
+    price: priceInput ? (parseInt(priceInput.value) || 4000) : 4000,
     description: descInput ? (descInput.value.trim() || 'Juego en DVD para PS2.') : 'Juego en DVD para PS2.'
   };
 
@@ -891,7 +926,7 @@ function openEditGameModal(gameId) {
   document.getElementById('edit-game-name').value = game.name;
   document.getElementById('edit-game-image').value = game.image.startsWith('data:image/svg+xml') ? '' : game.image;
   document.getElementById('edit-game-category').value = game.category;
-  document.getElementById('edit-game-price').value = game.price || (game.category === 'Los más pedidos' ? 4000 : 3500);
+  document.getElementById('edit-game-price').value = game.price || 4000;
   document.getElementById('edit-game-desc').value = game.description || '';
 
   const modal = document.getElementById('edit-game-modal');
@@ -918,7 +953,7 @@ function saveEditedGame(event) {
   const newName = document.getElementById('edit-game-name').value.trim();
   const newImage = document.getElementById('edit-game-image').value.trim();
   const newCat = document.getElementById('edit-game-category').value;
-  const newPrice = parseInt(document.getElementById('edit-game-price').value) || (newCat === 'Los más pedidos' ? 4000 : 3500);
+  const newPrice = parseInt(document.getElementById('edit-game-price').value) || 4000;
   const newDesc = document.getElementById('edit-game-desc').value.trim();
 
   game.name = newName || game.name;
@@ -989,7 +1024,7 @@ function addToCart(gameId) {
     cart.push({
       id: game.id,
       name: game.name,
-      price: game.price || 3500,
+      price: game.price || 4000,
       image: game.image,
       quantity: 1
     });
@@ -1069,12 +1104,12 @@ function renderCartModalContent() {
 
   if (shippingText) {
     if (totalQuantity === 0) {
-      shippingText.innerHTML = `🚚 Agrega 5 juegos para calificar para <strong>ENVÍO A DOMICILIO</strong> (0/5)`;
+      shippingText.innerHTML = `🚚 Agrega 5 juegos para calificar para <strong>ENVÍO A DOMICILIO en Río Grande</strong> (0/5)`;
     } else if (totalQuantity < 5) {
       const remaining = 5 - totalQuantity;
-      shippingText.innerHTML = `🚚 Agrega <strong>${remaining} ${remaining === 1 ? 'juego más' : 'juegos más'}</strong> para calificar para <strong>ENVÍO A DOMICILIO</strong> (${totalQuantity}/5)`;
+      shippingText.innerHTML = `🚚 Agrega <strong>${remaining} ${remaining === 1 ? 'juego más' : 'juegos más'}</strong> para calificar para <strong>ENVÍO A DOMICILIO en Río Grande</strong> (${totalQuantity}/5)`;
     } else {
-      shippingText.innerHTML = `🎉 ¡Meta alcanzada! Tienes <strong>${totalQuantity} juegos</strong>. Calificas para <strong>ENVÍO A DOMICILIO</strong>.`;
+      shippingText.innerHTML = `🎉 ¡Meta alcanzada! Tienes <strong>${totalQuantity} juegos</strong>. Calificas para <strong>ENVÍO A DOMICILIO en Río Grande</strong>.`;
     }
   }
 
@@ -1138,6 +1173,7 @@ function sendWhatsAppOrder() {
   });
 
   message += `\n💰 *TOTAL A PAGAR:* $${totalSum.toLocaleString('es-AR')}\n`;
+  message += "📍 *ZONA:* Río Grande, Tierra del Fuego\n";
   message += "💳 *MEDIO DE PAGO:* Los juegos se pagan al momento de la entrega.\n\n";
   message += "📌 Por favor confírmame disponibilidad para coordinar la entrega o envío. ¡Muchas gracias!";
 

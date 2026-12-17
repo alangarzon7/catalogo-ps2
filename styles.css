@@ -2042,4 +2042,69 @@ footer {
   }
 }
 
+/* ========================================================
+   6. BANNER DE PEDIDO DE JUEGO PERSONALIZADO (WHATSAPP)
+   ======================================================== */
+.request-game-banner {
+  margin: 36px 0 12px;
+  padding: 20px 24px;
+  background: linear-gradient(135deg, rgba(14, 20, 38, 0.94), rgba(0, 55, 145, 0.25));
+  border: 1.5px solid rgba(0, 255, 136, 0.4);
+  border-radius: 12px;
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.45), 0 0 16px rgba(0, 255, 136, 0.12);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.request-game-content {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex: 1 1 320px;
+}
+
+.request-game-icon {
+  font-size: 2rem;
+  line-height: 1;
+  flex-shrink: 0;
+}
+
+.request-game-text h3 {
+  font-family: var(--font-heading);
+  font-size: 1.05rem;
+  color: var(--cyan-glow);
+  margin-bottom: 4px;
+}
+
+.request-game-text p {
+  font-size: 0.95rem;
+  color: var(--text-muted);
+  margin: 0;
+}
+
+.request-game-text strong {
+  color: var(--green-glow);
+}
+
+.btn-whatsapp-request {
+  flex-shrink: 0;
+  padding: 12px 20px;
+  font-size: 0.95rem;
+}
+
+@media (max-width: 650px) {
+  .request-game-banner {
+    padding: 16px;
+    gap: 14px;
+  }
+  .btn-whatsapp-request {
+    width: 100%;
+    justify-content: center;
+  }
+}
+
+
 
